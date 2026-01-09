@@ -1,0 +1,7 @@
+app:
+  name: AI Productivity Hub
+  version: 1.0.0
+database:
+  url: ${DATABASE_URL}
+auth:
+  secret_key: ${SECRET_KEY}
